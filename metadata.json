@@ -1,0 +1,7 @@
+{
+  "description": "CrowdSense is a web-based platform that uses camera feeds and computer vision to estimate crowd size in real time.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "demo 2"
+}
